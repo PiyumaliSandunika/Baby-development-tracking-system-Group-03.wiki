@@ -13,15 +13,15 @@ Two tables are created to hold the information like weight which varies accordin
 | ID | Age | Height |
 |----|-----|--------|
 
-Another table is created with the date of vaccination, the vaccine, whether they are given or not and ID. This database is populated with data comparing with the standard vaccination schedule and the dates calculated according to the birthdate.
+Another table is created with the date of vaccination, the vaccine, whether they are given or not and ID. This table is populated with data comparing with the standard vaccination schedule and the dates calculated according to the birthdate.
 
 | ID | Vaccine | Date of Vaccination | Received |
 |----|---------|---------------------|----------|
 
 
-There will be three fixed databases including
-1. Standard weights , age , gender
-2. Standard heights, age , gender
+There will be five fixed tables in the database including
+1. Standard weights, age according to gender
+2. Standard heights, age according to gender
 3. Standard vaccination schedule
 
 Male_Standard_Weight

@@ -1,45 +1,29 @@
 When a baby is registered giving the details like weight, height at birth and  gender, they are stored in a database.
 When two or more babies are registered from the same user, they get stored in the same local database as the previous.
 
-
-ID
-Baby’s Name
-Gender
-Birthdate
-Weight(at birth)
-Height(at birth)
-
+**ID | Baby's_Name | Gender | Birthdate | Weight(at birth) | Height(at birth)**
 
 Two tables are created to hold the information like weight which varies according to the age, height which varies according to the age and the id of the baby.
 
-ID
-Age
-Weight
+**ID | Age | Weight**
 
+**ID | Age | Height** 
 
-ID
-Age
-Height
+Another table is created with the date of vaccination, the vaccine, whether they are given or not and ID. This database is populated with data comparing with the standard vaccination schedule and the dates calculated according to the birthdate.
 
-
-Another table is created with the date of vaccination,the vaccine,whether they are given or not and ID.This database is populated with data comparing with the standard vaccination schedule and the dates calculated according to the birthdate.
-
-ID
-Vaccine
-Date of Vaccination
-Recieved
-
+**ID | Vaccine | Date of Vaccination | Received**
 
 There will be three fixed databases including
-Standard weights , age , gender
-Standard heights, age , gender
-Standard vaccination schedule
+1. Standard weights , age , gender
+2. Standard heights, age , gender
+3. Standard vaccination schedule
+
 Male_Standard_Weight
 Age
 Max_Standard weight for that age
 Min_Standard weight for that age
 
-  Male_Standard_Height
+Male_Standard_Height
 Age 
 
 

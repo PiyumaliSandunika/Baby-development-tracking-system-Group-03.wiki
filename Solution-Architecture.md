@@ -22,7 +22,7 @@ Users can go to any interface and get the necessary information as follows
 When a baby is registered giving the details like weight, height at birth, and gender, they are stored in a database.
 When two or more babies are registered from the same user, they get stored in the same local database as the previous.
 
-| ID | Baby's_Name | Gender | Birthdate | Weight(at birth) | Height(at birth) |
+| ID | Baby's_Name | Gender | Birthdate | Current_Weight | Current_Height |
 |----| ------------|--------|-----------|------------------|------------------|
   
 Two tables are created to hold the information like weight which varies according to the age, height which varies according to the age, and the id of the baby.

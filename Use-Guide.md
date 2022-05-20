@@ -34,6 +34,8 @@
 * Add baby's age by years and months
 * Insert the data by _ADD_ option
 
+![Capture1](https://user-images.githubusercontent.com/100000096/169501847-ea35b561-2e81-4b1f-b5e7-13a9586071d8.PNG)
+
 * you can also view the past records in weight tracker
 
 ![Screenshot_20220520-115932 we](https://user-images.githubusercontent.com/100000096/169499241-d0a28af2-cf15-4704-bf45-1964a98d4749.png)
